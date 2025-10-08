@@ -43,20 +43,7 @@ The dataset includes labeled images of **7 local sheep breeds**, divided into tr
 Build a **robust deep learning model** that classifies each image into one of the seven sheep breeds using the provided dataset.  
 The model should generalize well to the unseen test data.
 
----
 
-## ⚙️ Rules and Guidelines
-
-- **External Data:**  
-  🚫 Using external datasets for training is strictly **prohibited**.  
-- **Manual Labeling:**  
-  🚫 Using **LLMs** or **vLLMs** to label test data is **not allowed**.  
-- **Code Review:**  
-  🧠 All submitted code will undergo a **review process** for compliance.  
-- **Teams:**  
-  👥 Maximum of **3 participants** per team.  
-- **Eligibility:**  
-  🌍 The competition is open globally, but **prizes** are limited to **Saudi residents**.
 
 ---
 
